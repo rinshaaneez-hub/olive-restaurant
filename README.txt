@@ -35,3 +35,8 @@ IMAGE UPDATE (VERSION 04)
 LATEST PHOTO UPDATE (V5)
 - The chicken mandi photo you supplied is now used in the homepage hero and the first Kuzhi Mandi feature card.
 - The second supplied rice photo was not added because it appears to show fish, and you said Fish Mandi is not offered.
+
+DESIGN REFRESH (V6)
+- New mobile-first layout and warm palette based on the restaurant's own sign: saffron, charcoal and olive.
+- Colours, spacing and fonts are set at the top of style.css.
+- images/olive-logo-400.png is a small copy of the logo used by the page. The original full-size logo is kept.
